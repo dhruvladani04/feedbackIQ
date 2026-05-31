@@ -1,0 +1,37 @@
+[project]
+name = "feedbackiq"
+version = "0.1.0"
+description = "FeedbackIQ — AI-powered product feedback synthesizer (backend)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "python-multipart>=0.0.12",
+    "sqlalchemy>=2.0",
+    "langgraph>=0.2.40",
+    "langchain-core>=0.3",
+    "chromadb>=0.5.15",
+    "celery>=5.4",
+    "redis>=5.2",
+]
+
+[project.optional-dependencies]
+# Real external integrations — only needed when credentials exist. Guarded imports
+# mean the POC runs offline without these installed.
+gemini = ["google-genai>=1.0"]  # new SDK; powers gemini-embedding-2 + 2.5 Flash/Pro
+mcp = ["langchain-mcp-adapters>=0.0.5"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "httpx>=0.27",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100

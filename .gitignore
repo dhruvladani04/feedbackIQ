@@ -1,0 +1,42 @@
+# ───────────────────────────── Secrets (NEVER commit) ─────────────────────────
+# .env holds a live Slack bot token + Gemini API key.
+.env
+.env.local
+.env.*.local
+
+# ───────────────────────────── Python / uv ────────────────────────────────────
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ───────────────────────────── Node / frontend build ──────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# ───────────────────────── Local data stores (generated) ──────────────────────
+# SQLite DB + ChromaDB persistence — regenerated on first boot / ingest.
+data/
+
+# ──────────────── Project process / authoring artifacts (kept private) ────────
+.claude/
+CLAUDE.md
+inputs/
+memory/
+specs/
+
+# ───────────────────────────── Logs & scratch ─────────────────────────────────
+*.log
+_*.json
+_*.log
+
+# ───────────────────────────── IDE / OS ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
