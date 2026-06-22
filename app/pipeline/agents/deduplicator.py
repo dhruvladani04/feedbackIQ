@@ -33,7 +33,7 @@ def deduplicate(state: FeedbackState) -> FeedbackState:
     texts = [it["text"] for it in items]
     embs = gemini.embed(texts)
 
-    # Persist embeddings to ChromaDB on disk (CLAUDE.md hard rule).
+    # Persist embeddings to ChromaDB on disk (hard rule).
     get_vectorstore().add(ids, embs, texts)
 
     threshold = settings.dedup_similarity_threshold

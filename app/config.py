@@ -38,8 +38,8 @@ class Settings(BaseSettings):
     workspace_name: str = "Acme Product Team"
     brief_timezone: str = "America/New_York"
 
-    # Pipeline constants (see memory/decisions.md)
-    classify_batch_size: int = 100  # hard cap — never exceed (CLAUDE.md)
+    # Pipeline constants
+    classify_batch_size: int = 100  # hard cap — never exceed
     dedup_similarity_threshold: float = 0.92
     quote_match_threshold: float = 0.95  # AC-4 difflib ratio
     trend_threshold_pct: float = 20.0  # ±20% band for trend arrows (PM-tunable)

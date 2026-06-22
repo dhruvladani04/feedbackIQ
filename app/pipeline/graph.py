@@ -1,4 +1,4 @@
-"""LangGraph StateGraph definition (memory/decisions.md: LangGraph over raw chains
+"""LangGraph StateGraph definition (LangGraph over raw chains
 for the conditional retry edge + checkpointing).
 
   preprocess → classify → deduplicate → prioritize → synthesize

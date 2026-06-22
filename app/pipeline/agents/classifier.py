@@ -1,5 +1,5 @@
 """Classifier agent — assigns theme/sentiment/product_area/confidence via Gemini
-2.5 Flash. CLAUDE.md hard rule: never send >100 items per Flash call. We chunk
+2.5 Flash. Hard rule: never send >100 items per Flash call. We chunk
 to settings.classify_batch_size and assert the cap so a regression fails loudly."""
 from __future__ import annotations
 

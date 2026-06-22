@@ -1,7 +1,7 @@
 import type { Sentiment, Theme, Trend } from "./types";
 
 // Stable color per theme for charts + badges. POC-UI: palette picked for contrast,
-// not from a source — see ui-decisions.md (Theme breakdown chart).
+// not from a source.
 export const THEME_COLOR: Record<Theme, string> = {
   Onboarding: "#6366f1",
   Performance: "#ef4444",
@@ -13,7 +13,7 @@ export const THEME_COLOR: Record<Theme, string> = {
   Other: "#94a3b8",
 };
 
-// Trend vocabulary — 4-state ↑ ↓ → ✦ (resolved conflict #7). PM-tunable threshold
+// Trend vocabulary — 4-state ↑ ↓ → ✦. PM-tunable threshold
 // default ±20% lives on the backend; the symbol is chosen there and sent down.
 export const TREND_SYMBOL: Record<Trend, string> = {
   up: "↑",
@@ -29,8 +29,7 @@ export const TREND_LABEL: Record<Trend, string> = {
   new: "New theme",
 };
 
-// POC-UI: sentiment uses geometric/emoji icon + color (two channels, colorblind-safe)
-// — see ui-decisions.md (Sentiment display). Open question logged there re: emoji formality.
+// POC-UI: sentiment uses geometric/emoji icon + color (two channels, colorblind-safe).
 export const SENTIMENT_DISPLAY: Record<Sentiment, { icon: string; label: string; color: string }> = {
   [-1]: { icon: "😟", label: "Negative", color: "#ef4444" },
   [0]: { icon: "😐", label: "Neutral", color: "#94a3b8" },

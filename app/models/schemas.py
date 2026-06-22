@@ -7,7 +7,7 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict
 from pydantic.alias_generators import to_camel
 
-# Fixed 8-category taxonomy (resolved conflict #1 — hardcoded enum for POC)
+# Fixed 8-category taxonomy (hardcoded enum for POC)
 Theme = Literal[
     "Onboarding",
     "Performance",
@@ -31,7 +31,7 @@ THEMES: tuple[Theme, ...] = (
 
 Sentiment = Literal[-1, 0, 1]
 SourceKind = Literal["csv", "slack", "drive"]
-Trend = Literal["up", "down", "flat", "new"]  # ↑ ↓ → ✦ (resolved conflict #7)
+Trend = Literal["up", "down", "flat", "new"]  # ↑ ↓ → ✦ (4-state trend vocabulary)
 ConnectionState = Literal["connected", "reconnect", "error", "disconnected"]
 
 

@@ -1,5 +1,5 @@
 """Prioritizer agent — aggregates classified items into themes, scores each with
-the priority formula (glossary), and assigns a 4-state trend vs. the prior week.
+the priority formula, and assigns a 4-state trend vs. the prior week.
 
 Priority = 0.4·volume_norm + 0.3·urgency + 0.2·sentiment_weight + 0.1·recency  (→ 1..10)
 

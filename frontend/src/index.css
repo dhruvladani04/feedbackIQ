@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* POC-UI: shadcn/ui design-token palette — see ui-decisions.md (Tech stack for UI).
+/* POC-UI: shadcn/ui design-token palette.
    Light content area; sidebar uses its own dark tokens below. */
 @layer base {
   :root {

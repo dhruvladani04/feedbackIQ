@@ -1,4 +1,4 @@
-"""HTTP endpoints — thin (CLAUDE.md: no business logic here; delegate to services).
+"""HTTP endpoints — thin (no business logic here; delegate to services).
 JSON shapes match frontend/src/lib/types.ts so the React client wires in directly."""
 from __future__ import annotations
 

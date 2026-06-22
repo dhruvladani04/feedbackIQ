@@ -1,4 +1,4 @@
-"""Classifier batch cap (CLAUDE.md hard rule: never >100 items per Flash call)
+"""Classifier batch cap (hard rule: never >100 items per Flash call)
 plus taxonomy sanitization of raw LLM output (FR-04)."""
 from __future__ import annotations
 

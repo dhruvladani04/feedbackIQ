@@ -1,7 +1,7 @@
-"""Celery app + Beat schedule (memory/decisions.md: FastAPI + Celery; the pipeline
+"""Celery app + Beat schedule (FastAPI + Celery; the pipeline
 runs 1-3 min and must not block HTTP).
 
-Schedule (resolved conflict #3 — hourly batch poll, not real-time):
+Schedule (hourly batch poll, not real-time):
   - hourly: poll connectors and ingest new items
   - Monday 09:00 (workspace tz): generate + deliver the weekly brief (FR-06)
 

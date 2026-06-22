@@ -6,9 +6,8 @@ import { isQuoteVerified } from "@/lib/verifyQuote";
 import { formatDate } from "@/lib/utils";
 import type { Brief, BriefTheme } from "@/lib/types";
 
-// Renders the Feedback Brief in the template format
-// (inputs/templates/feedback-brief-template.md): exec summary, top themes with
-// trend arrow + verbatim quotes + pattern + neutral implication, sources, notes.
+// Renders the Feedback Brief in the template format: exec summary, top themes
+// with trend arrow + verbatim quotes + pattern + neutral implication, sources, notes.
 export function BriefContent({ brief }: { brief: Brief }) {
   return (
     <div className="space-y-6">
@@ -112,7 +111,7 @@ function ThemeBlock({ t }: { t: BriefTheme }) {
         })}
       </ul>
 
-      {/* Neutral, data-grounded implication (resolved conflict #4) */}
+      {/* Neutral, data-grounded implication */}
       <p className="text-sm text-muted-foreground">
         <span className="font-medium text-foreground">Implication:</span> {t.implication}
       </p>

@@ -1,5 +1,5 @@
-"""MCP connectors for Slack + Google Drive (CLAUDE.md hard rule: MCP-first, never
-write custom Slack/Drive OAuth/API code — see memory/decisions.md).
+"""MCP connectors for Slack + Google Drive (hard rule: MCP-first, never
+write custom Slack/Drive OAuth/API code).
 
 Slack ingestion is LIVE here: it spins up the official Slack MCP server over stdio
 via `MultiServerMCPClient`, lists the monitored channels, pulls recent history, and

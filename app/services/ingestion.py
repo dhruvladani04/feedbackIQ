@@ -1,6 +1,6 @@
 """Ingestion service — turns sources (CSV bytes, MCP connectors) into raw items.
 Raw items always flow through the pipeline's Preprocessor (PII redaction) before
-any storage (CLAUDE.md hard rule)."""
+any storage (hard rule)."""
 from __future__ import annotations
 
 import csv

@@ -1,6 +1,6 @@
 // AC-4 (anti-hallucination) — client-side mirror of the backend's quote verification.
-// The backend's verification pass is authoritative (difflib ratio >= 0.95, see
-// memory/decisions.md). This client check renders a visible "verified against source"
+// The backend's verification pass is authoritative (difflib ratio >= 0.95).
+// This client check renders a visible "verified against source"
 // trust signal in the brief so the guarantee is shown, not just asserted.
 // POC: substring/normalized match — the real verification is the backend's job.
 

@@ -1,4 +1,4 @@
-"""Preprocessor PII redaction (CLAUDE.md hard rule + resolved conflict #6:
+"""Preprocessor PII redaction (hard rule:
 names + emails + account IDs must be redacted before any storage)."""
 from __future__ import annotations
 

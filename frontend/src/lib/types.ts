@@ -1,7 +1,7 @@
 // Domain types — mirror the backend pipeline contract so the real API can drop in
-// behind the same shapes. Source: extracted-requirements.md FR-04/05/06, brief template.
+// behind the same shapes (FR-04/05/06).
 
-// FR-04: fixed 8-category taxonomy (hardcoded enum for POC — resolved conflict #1)
+// FR-04: fixed 8-category taxonomy (hardcoded enum for POC)
 export const THEMES = [
   "Onboarding",
   "Performance",
@@ -42,7 +42,7 @@ export interface Cluster {
 }
 
 // FR-06 / template: one theme block in the brief
-export type Trend = "up" | "down" | "flat" | "new"; // ↑ ↓ → ✦ (resolved conflict #7, 4-state)
+export type Trend = "up" | "down" | "flat" | "new"; // ↑ ↓ → ✦ (4-state)
 
 export interface BriefTheme {
   theme: Theme;
@@ -52,7 +52,7 @@ export interface BriefTheme {
   trendPctChange: number; // vs last week
   quotes: { text: string; sourceLabel: string; date: string; itemId: string }[];
   pattern: string; // 2-3 sentence pattern description
-  implication: string; // neutral, data-grounded implication (resolved conflict #4)
+  implication: string; // neutral, data-grounded implication
 }
 
 export interface Brief {

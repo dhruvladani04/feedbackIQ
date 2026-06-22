@@ -1,4 +1,4 @@
-"""ChromaDB wrapper. Embeddings ALWAYS persist to disk (CLAUDE.md hard rule —
+"""ChromaDB wrapper. Embeddings ALWAYS persist to disk (hard rule —
 never in-memory only). Cosine space so the 0.92 dedup threshold is meaningful.
 Embeddings are supplied explicitly by the Gemini adapter, so Chroma's bundled
 embedder is never invoked."""

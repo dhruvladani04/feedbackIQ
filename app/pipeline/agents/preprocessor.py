@@ -1,8 +1,8 @@
 """Preprocessor agent — the FIRST node. Cleans raw text and redacts PII BEFORE
-anything is embedded or stored (CLAUDE.md hard rule; resolved conflict #6:
-redact names + emails + account IDs). Also strips HTML and drops items <10 chars.
+anything is embedded or stored (hard rule: redact names + emails + account IDs).
+Also strips HTML and drops items <10 chars.
 
-POC: regex-based PII redaction stands in for spaCy NER (glossary). Emails and
+POC: regex-based PII redaction stands in for spaCy NER. Emails and
 account IDs are matched robustly; name redaction is cue-based and best-effort —
 replace with spaCy NER before prod (# POC).
 """

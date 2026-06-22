@@ -1,5 +1,5 @@
 """Brief service — orchestrates a full pipeline run and persists the results.
-This is the seam the API and Celery beat both call (CLAUDE.md: endpoints stay
+This is the seam the API and Celery beat both call (endpoints stay
 thin, business logic lives here)."""
 from __future__ import annotations
 

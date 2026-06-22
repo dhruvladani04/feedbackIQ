@@ -8,7 +8,7 @@ import { formatDate } from "@/lib/utils";
 import type { Brief } from "@/lib/types";
 
 // POC-UI: weekly brief shown as an expandable card at the top of the dashboard,
-// not a separate page — see ui-decisions.md (Brief delivery card in dashboard).
+// not a separate page.
 export function BriefCard({ brief }: { brief: Brief }) {
   const [open, setOpen] = useState(false);
 

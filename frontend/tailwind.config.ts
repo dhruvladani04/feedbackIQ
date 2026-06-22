@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 
-// POC-UI: dark sidebar + light content visual language — see ui-decisions.md (2026-05-30 Overall visual language)
+// POC-UI: dark sidebar + light content visual language
 const config: Config = {
   darkMode: ["class"],
   content: ["./index.html", "./src/**/*.{ts,tsx}"],

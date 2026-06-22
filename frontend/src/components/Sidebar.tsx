@@ -18,7 +18,7 @@ const NAV = [
   { to: "/settings", label: "Settings", icon: Settings, end: false },
 ];
 
-// POC-UI: connection status dot (green/yellow/red) — see ui-decisions.md (Connection status indicator)
+// POC-UI: connection status dot (green/yellow/red) — standard SaaS pattern
 const DOT: Record<ConnectionState, string> = {
   connected: "bg-emerald-400",
   reconnect: "bg-amber-400",
@@ -40,7 +40,7 @@ export function Sidebar() {
   }, []);
 
   return (
-    // POC-UI: dark sidebar + light content — see ui-decisions.md (Overall visual language)
+    // POC-UI: dark sidebar + light content
     <aside className="flex h-screen w-60 flex-col bg-sidebar text-sidebar-foreground">
       <div className="flex items-center gap-2 px-5 py-5">
         <div className="flex h-8 w-8 items-center justify-center rounded-md bg-primary">

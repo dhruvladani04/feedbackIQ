@@ -1,6 +1,6 @@
-"""Gemini adapter — the ONLY module that talks to Gemini (CLAUDE.md: never call
+"""Gemini adapter — the ONLY module that talks to Gemini (never call
 Gemini from app/api/). Flash for classification/priority, Pro for synthesis,
-text-embedding-004 for embeddings (see memory/decisions.md).
+text-embedding-004 for embeddings.
 
 POC: when GEMINI_API_KEY is absent, every method falls back to a DETERMINISTIC
 mock so the pipeline runs and tests pass offline. Each mock is marked. Replace

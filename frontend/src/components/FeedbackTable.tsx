@@ -6,8 +6,7 @@ import { formatDate } from "@/lib/utils";
 import { cn } from "@/lib/utils";
 import type { FeedbackItem } from "@/lib/types";
 
-// POC-UI: table view (date · source · text · theme · sentiment · expand) —
-// see ui-decisions.md (Feedback item list layout + Sentiment display + Confidence score).
+// POC-UI: table view (date · source · text · theme · sentiment · expand).
 export function FeedbackTable({ items }: { items: FeedbackItem[] }) {
   const [expanded, setExpanded] = useState<string | null>(null);
 
@@ -98,7 +97,7 @@ function ExpandedRow({ item }: { item: FeedbackItem }) {
             also: {t}
           </Badge>
         ))}
-        {/* POC-UI: confidence shown only in expanded row — see ui-decisions.md (Confidence score display) */}
+        {/* POC-UI: confidence shown only in expanded row */}
         <Badge variant={lowConfidence ? "warning" : "outline"} className={cn(lowConfidence && "gap-1")}>
           {Math.round(item.confidence * 100)}% confidence
           {lowConfidence && " · review"}

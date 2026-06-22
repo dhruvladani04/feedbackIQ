@@ -1,6 +1,6 @@
 """AC-4 — anti-hallucination. The non-negotiable guarantee: no quote reaches a
 brief unless it exists verbatim in the source feedback. This is the most
-important test in the suite (CLAUDE.md)."""
+important test in the suite."""
 from __future__ import annotations
 
 import app.pipeline.agents.synthesizer as synth

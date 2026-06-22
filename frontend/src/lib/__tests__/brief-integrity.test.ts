@@ -42,7 +42,7 @@ describe("AC-4: brief quotes are grounded in source feedback", () => {
   });
 });
 
-// FR-04: classification must use the fixed 8-category taxonomy (resolved conflict #1).
+// FR-04: classification must use the fixed 8-category taxonomy.
 describe("FR-04: items use the fixed 8-category taxonomy", () => {
   it("every item's primaryTheme is a valid taxonomy member", () => {
     const valid = new Set<string>(THEMES);

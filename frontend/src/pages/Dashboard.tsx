@@ -19,7 +19,7 @@ export function Dashboard() {
 
   if (items === null) return <PageSkeleton />;
 
-  // POC-UI: empty state with two CTAs — see ui-decisions.md (Empty state)
+  // POC-UI: empty state with two CTAs
   if (items.length === 0) return <EmptyState />;
 
   const negative = items.filter((i) => i.sentiment === -1).length;

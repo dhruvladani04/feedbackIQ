@@ -1,6 +1,6 @@
 """Synthesizer agent — assembles the Feedback Brief (Gemini 2.5 Pro for the
 executive summary) and runs the ANTI-HALLUCINATION quote verification pass (AC-4,
-non-negotiable — CLAUDE.md / memory/decisions.md).
+non-negotiable).
 
 Every quote in the brief is copied verbatim from a source item, then independently
 verified (difflib ratio >= 0.95) against the source corpus. If any quote fails,
@@ -8,7 +8,7 @@ the graph retries synthesis with a stricter prompt (max 2 retries); quotes still
 failing after that are dropped and the brief is flagged for human review.
 
 Theme 'pattern' and 'implication' are deterministic, source-grounded summaries
-(neutral implication — resolved conflict #4), not free-form generation, so the
+(neutral implication), not free-form generation, so the
 only model-authored prose is the executive summary.
 """
 from __future__ import annotations
@@ -22,7 +22,7 @@ from app.services.gemini import get_gemini
 
 settings = get_settings()
 
-MAX_SYNTH_ATTEMPTS = 3  # initial + 2 retries (decisions.md)
+MAX_SYNTH_ATTEMPTS = 3  # initial + 2 retries
 MAX_THEMES = 5
 QUOTES_PER_THEME = 3
 
@@ -85,7 +85,7 @@ def _pattern(theme: str, stat: dict) -> str:
 
 
 def _implication(theme: str, stat: dict) -> str:
-    # Neutral, data-grounded observation — NOT a recommendation (resolved conflict #4).
+    # Neutral, data-grounded observation — NOT a recommendation.
     return (
         f"The volume and sentiment on {theme} suggest it is where this week's signal "
         f"would most directly map to PM attention."
@@ -110,7 +110,7 @@ def synthesize(state: FeedbackState) -> FeedbackState:
         failed = verify_quotes([q["text"] for q in quotes], corpus)
         all_failures.extend(failed)
         if failed and attempt >= MAX_SYNTH_ATTEMPTS:
-            # Safety net: drop unverifiable quotes and flag (decisions.md).
+            # Safety net: drop unverifiable quotes and flag.
             quotes = [q for q in quotes if q["text"] not in failed]
             notes.append(
                 f"AC-4: dropped {len(failed)} unverifiable quote(s) in {s['theme']} after "
